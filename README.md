@@ -1,38 +1,65 @@
+<h1 align="center">Kuldeep Sharma</h1>
 
-<h1 align="center">HEY BROOO! <img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="30px"></h1> 
+<p align="center">
+  <b>Full-Stack Developer (MERN)</b><br />
+  I build web apps with React, Node.js, Express and MongoDB.
+</p>
 
-<p align="center"> <img src="https://private-user-images.githubusercontent.com/74038190/371756373-fddcdbcd-5ea2-4416-9f59-ca7fd9394aca.gif?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDM2MjU5NjgsIm5iZiI6MTc0MzYyNTY2OCwicGF0aCI6Ii83NDAzODE5MC8zNzE3NTYzNzMtZmRkY2RiY2QtNWVhMi00NDE2LTlmNTktY2E3ZmQ5Mzk0YWNhLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA0MDIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNDAyVDIwMjc0OFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTU5YmU4ODczZmQ4ZjYzM2U1MzI3ZmY4Yzc4NTFjNGJiMmYwOTBjMzJkMjRhNGZmNTVjMWE2OTFlZjJhYWE2ZDYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.7TRcfUDRvpVWS3N3MaVHewElPqoO9zefxfFQHEEsclg" height="140px" width="140px"> <br />
-<img src="https://user-images.githubusercontent.com/74038190/215768924-1014d363-b416-4080-8c74-808583e81735.png">
-   
-## :wave:  About Me 
-<img src="https://cdn2.iconfinder.com/data/icons/social-media-2199/64/social_media_isometric_6-twitter-512.png" height="80px" width="80px" alt="Twitter" align="right"><img src="https://cdn2.iconfinder.com/data/icons/social-media-2199/64/social_media_isometric_14-linkedin-512.png" height="80px" width="80px" alt="Twitter" align="right">
-👩‍🎓 Hey! I'm Kuldeep Sharma,aspiring Software Developer.
+<p align="center">
+  <a href="https://leetcode.com/u/Kuldeep_1Sharma/"><img src="https://img.shields.io/badge/LeetCode-Kuldeep__1Sharma-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode profile" /></a>
+  <a href="https://github.com/Kuldeep8410?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
+</p>
 
-👩‍💻 Nowadays, I’m learning Web Development. I regularly practice DSA questions on [**LeetCode**](https://leetcode.com/u/Kuldeep_1Sharma/) and always up for quick coding brainstorming sessions!
-<br> 
+---
 
-## 🛠 &nbsp;Tech Stack
+## About me
 
-- 💻 &nbsp;
-  ![C](https://img.shields.io/badge/-C-333333?style=flat&logo=C%2B%2B&logoColor=00599C)
-  ![C++](https://img.shields.io/badge/-C++-333333?style=flat&logo=C%2B%2B&logoColor=00599C)
-  ![Java](https://img.shields.io/badge/-Java-333333?style=flat&logo=Java&logoColor=007396)
-  ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
-- 🌐 &nbsp;
-  ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
-  ![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-- 🛢 &nbsp;
-  ![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql)
-  ![MongoDB](https://img.shields.io/badge/-MongoDB-333333?style=flat&logo=mongodb)
-- ⚙️ &nbsp;
-  ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-  ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
-- 🔧 &nbsp;
-  ![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat&logo=visual-studio-code&logoColor=007ACC)
+- Building full-stack applications, from REST APIs and authentication to responsive React interfaces
+- Practising data structures and algorithms in Java, with regular problem solving on LeetCode
+- Exploring machine learning with Python and TensorFlow
+- Open to collaborating on web projects
 
-<br/>
+## Featured projects
 
+### Uniator: campus management platform
+A web app for students, teachers and administrators, with class and attendance management, QR-based entry and exit, OTP verification, and a community space for posts, comments and chat rooms.
 
+**Stack:** React, Redux Toolkit, Tailwind CSS, Node.js, Express, MongoDB, Redis, JWT, Cloudinary
 
+[Live demo](https://frontend-uniator.vercel.app) · [Frontend code](https://github.com/Kuldeep8410/Frontend-Uniator) · [Backend code](https://github.com/Kuldeep8410/Uniator-backend)
 
+### More work
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Expert booking app](https://github.com/Kuldeep8410/projass) | Session booking app with a Socket.IO backend | React, Express, MongoDB, Socket.IO |
+| [HabitQuest](https://github.com/Kuldeep8410/habitizer) | Website for a gamified habit-tracking concept | Next.js, TypeScript, Framer Motion |
+| [MNIST digit classification](https://github.com/Kuldeep8410/MNIST_Digit_Classification) | Neural network that recognises handwritten digits | Python, TensorFlow, Keras, OpenCV |
+| [DSA practice](https://github.com/Kuldeep8410/dsa-practice) | Graphs, trees, dynamic programming and backtracking | Java |
+
+## Tech stack
+
+**Languages**<br />
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Frontend**<br />
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Backend and databases**<br />
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+**Tools**<br />
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
